@@ -740,6 +740,151 @@
    "photoCredit": "Infrogmation of New Orleans, CC BY-SA 2.0, Wikimedia Commons",
    "source": "idee",
    "favori": false
+  },
+  "idee-pl-tartiflette": {
+   "titre": "Tartiflette",
+   "repas": [
+    "plat"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "1 kg de pommes de terre à chair ferme",
+    "200 g de lardons (ou dés de jambon)",
+    "1 oignon",
+    "1 reblochon (ou 250 g de raclette pour un goût plus doux)",
+    "10 cl de crème fraîche",
+    "1 noisette de beurre",
+    "Sel, poivre"
+   ],
+   "etapes": "1. Cuire les pommes de terre 20 min à l'eau salée, les éplucher et les couper en rondelles.\n2. Faire revenir l'oignon émincé et les lardons dans le beurre 5 min.\n3. Préchauffer le four à 200 °C. Mélanger pommes de terre, lardons, oignon et crème dans un plat.\n4. Couper le fromage en deux dans l'épaisseur, le poser croûte vers le haut sur le dessus.\n5. Cuire 25 min jusqu'à ce que le fromage soit fondu et doré.",
+   "duree": 60,
+   "portions": 4,
+   "notes": "Plat d'hiver à mettre bien chaud dans une boîte isotherme. Sans fruits à coque.",
+   "source": "idee",
+   "favori": false,
+   "photoCredit": "Benoît Prieur, CC0, Wikimedia Commons",
+   "photo": "d93dd44813a61ac1d5d5997418094756"
+  },
+  "idee-ent-potage-poireaux": {
+   "titre": "Potage poireaux-pommes de terre",
+   "repas": [
+    "entree"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "3 poireaux",
+    "3 pommes de terre",
+    "1 oignon",
+    "1 noix de beurre",
+    "1 litre d'eau ou de bouillon de légumes",
+    "10 cl de crème ou de lait",
+    "Sel"
+   ],
+   "etapes": "1. Laver les poireaux et les couper en rondelles ; éplucher et couper les pommes de terre en dés.\n2. Faire suer l'oignon et les poireaux dans le beurre 5 min.\n3. Ajouter les pommes de terre et le bouillon, saler, cuire 25 min à couvert.\n4. Mixer finement avec la crème ou le lait.",
+   "duree": 40,
+   "portions": 4,
+   "notes": "Se transporte chaud dans une thermos. Se congèle bien en portions. Sans fruits à coque.",
+   "source": "idee",
+   "favori": false,
+   "photoCredit": "Vegan Feast Catering, CC BY 2.0, Wikimedia Commons",
+   "photo": "5094b5eea604dbe2aa1ae85abcbffcd3"
+  },
+  "idee-pl-petit-sale-lentilles": {
+   "titre": "Petit salé aux lentilles",
+   "repas": [
+    "plat"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "600 g de petit salé (poitrine ou palette demi-sel)",
+    "300 g de lentilles vertes",
+    "2 carottes",
+    "1 oignon",
+    "1 bouquet garni",
+    "Poivre"
+   ],
+   "etapes": "1. Dessaler le petit salé 1 h dans l'eau froide, puis le cuire 1 h dans une grande casserole d'eau avec le bouquet garni.\n2. Ajouter les lentilles rincées, les carottes en rondelles et l'oignon coupé.\n3. Cuire encore 30 à 35 min jusqu'à ce que les lentilles soient tendres. Poivrer (pas de sel).\n4. Couper la viande en petits morceaux pour l'enfant.",
+   "duree": 120,
+   "portions": 4,
+   "notes": "Encore meilleur réchauffé le lendemain : idéal pour la boîte isotherme. Sans fruits à coque.",
+   "source": "idee",
+   "favori": false,
+   "photoCredit": "Thomon, CC BY-SA 4.0, Wikimedia Commons",
+   "photo": "75c496fcd6f4cc3728c17ced4c9d8d5c"
+  },
+  "idee-ds-clafoutis-cerises": {
+   "titre": "Clafoutis aux cerises",
+   "repas": [
+    "dessert",
+    "gouter"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "500 g de cerises (surgelées en hiver, dénoyautées pour un enfant)",
+    "3 œufs",
+    "80 g de sucre",
+    "80 g de farine",
+    "25 cl de lait",
+    "1 sachet de sucre vanillé",
+    "1 noisette de beurre (pour le moule)"
+   ],
+   "etapes": "1. Préchauffer le four à 180 °C et beurrer un moule.\n2. Fouetter les œufs avec les sucres, ajouter la farine puis le lait petit à petit.\n3. Répartir les cerises dans le moule et verser la pâte dessus.\n4. Cuire 35 à 40 min. Laisser refroidir avant de couper en parts.",
+   "duree": 50,
+   "portions": 6,
+   "notes": "Version sans poudre d'amande. Bien dénoyauter les cerises pour l'école. Se garde 2 jours au frais.",
+   "source": "idee",
+   "favori": false,
+   "photoCredit": "Joan-T (Wikipédia en français), CC BY-SA 3.0, Wikimedia Commons",
+   "photo": "ceddc89ddabadf0de1824c2ee7868f22"
+  },
+  "idee-lb-awamat": {
+   "titre": "Awamat (beignets au sirop)",
+   "repas": [
+    "gouter"
+   ],
+   "cuisine": "libanaise",
+   "ingredients": [
+    "250 g de farine",
+    "1 c. à café de levure de boulanger",
+    "1 c. à soupe de sucre",
+    "1 pincée de sel",
+    "30 cl d'eau tiède",
+    "Huile de friture",
+    "Sirop : 200 g de sucre, 10 cl d'eau, quelques gouttes de jus de citron, 1 c. à café d'eau de fleur d'oranger"
+   ],
+   "etapes": "1. Préparer le sirop : faire bouillir sucre, eau et citron 10 min, ajouter la fleur d'oranger et laisser refroidir.\n2. Mélanger farine, levure, sucre, sel et eau tiède pour obtenir une pâte collante. Couvrir et laisser lever 1 h.\n3. Faire chauffer l'huile. Former de petites boules avec une cuillère et les faire frire jusqu'à ce qu'elles soient dorées.\n4. Égoutter puis tremper aussitôt dans le sirop froid.",
+   "duree": 90,
+   "portions": 6,
+   "notes": "Dans une petite boîte, 3 ou 4 boules suffisent. Sans fruits à coque (ne pas ajouter de pistaches).",
+   "source": "idee",
+   "favori": false,
+   "photoCredit": "Wikiemirati, CC BY-SA 4.0, Wikimedia Commons",
+   "photo": "938021ea3ea11080781e435154bb040d"
+  },
+  "idee-gt-mannele": {
+   "titre": "Mannele de la Saint-Nicolas",
+   "repas": [
+    "gouter"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "500 g de farine",
+    "20 g de levure de boulanger fraîche (ou 7 g sèche)",
+    "25 cl de lait tiède",
+    "70 g de sucre",
+    "80 g de beurre mou",
+    "1 œuf + 1 jaune pour dorer",
+    "1 pincée de sel",
+    "Pépites de chocolat ou raisins secs pour les yeux"
+   ],
+   "etapes": "1. Délayer la levure dans le lait tiède. Mélanger farine, sucre, sel, œuf et le lait, pétrir 10 min puis incorporer le beurre.\n2. Laisser lever 1 h 30 sous un torchon.\n3. Diviser en 8 boules, les aplatir en ovale et former tête, bras et jambes avec des coups de ciseaux.\n4. Ajouter les yeux et boutons, dorer au jaune d'œuf, laisser lever 30 min.\n5. Cuire 15 à 18 min à 180 °C.",
+   "duree": 150,
+   "portions": 8,
+   "notes": "Pour la Saint-Nicolas (6 décembre). Vérifier que les pépites de chocolat ne portent pas la mention traces de fruits à coque.",
+   "source": "idee",
+   "favori": false,
+   "photoCredit": "Nicolas Herrmann, CC BY-SA 3.0, Wikimedia Commons",
+   "photo": "6b9db8d0dca36c8093ff590da26a70e1"
   }
  },
  "menus": {
