@@ -885,6 +885,167 @@
    "favori": false,
    "photoCredit": "Nicolas Herrmann, CC BY-SA 3.0, Wikimedia Commons",
    "photo": "6b9db8d0dca36c8093ff590da26a70e1"
+  },
+  "idee-pl-pot-au-feu": {
+   "titre": "Pot-au-feu",
+   "repas": [
+    "plat"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "1 kg de bœuf à pot-au-feu (paleron, macreuse, gîte)",
+    "1 os à moelle (facultatif)",
+    "5 carottes",
+    "3 poireaux",
+    "2 navets",
+    "1 branche de céleri",
+    "1 oignon piqué de 2 clous de girofle",
+    "1 bouquet garni (thym, laurier, persil)",
+    "8 pommes de terre",
+    "Gros sel, poivre"
+   ],
+   "etapes": "1. Mettre la viande dans une grande cocotte, couvrir d'eau froide, porter à ébullition et écumer.\n2. Ajouter l'oignon piqué, le bouquet garni et le gros sel, puis laisser frémir 2 h à couvert.\n3. Ajouter les carottes, les poireaux ficelés, les navets et le céleri, cuire encore 45 min.\n4. Cuire les pommes de terre à part dans un peu de bouillon, 25 min.\n5. Servir la viande coupée en morceaux avec les légumes et un peu de bouillon.",
+   "duree": 210,
+   "portions": 6,
+   "notes": "Plat d'hiver qui se prépare la veille : viande et légumes dans une boîte isotherme, bouillon chaud dans un thermos. Le reste de viande sert pour un hachis parmentier. Sans fruits à coque.",
+   "source": "idee",
+   "favori": false,
+   "photo": "2d731e6a8459e4053db92da8067d2b59",
+   "photoCredit": "Arnaud 25, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  "idee-pl-cake-sale": {
+   "titre": "Cake salé jambon-courgette",
+   "repas": [
+    "plat",
+    "entree"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "3 œufs",
+    "180 g de farine",
+    "1 sachet de levure chimique",
+    "10 cl de lait",
+    "10 cl d'huile d'olive",
+    "150 g de dés de jambon",
+    "1 courgette",
+    "100 g d'emmental râpé",
+    "Sel, poivre"
+   ],
+   "etapes": "1. Préchauffer le four à 180 °C et huiler un moule à cake.\n2. Râper la courgette, la saler et la presser pour enlever l'eau.\n3. Fouetter les œufs, ajouter la farine et la levure, puis le lait et l'huile.\n4. Incorporer le jambon, la courgette et le fromage, poivrer.\n5. Verser dans le moule et cuire 45 min (la lame doit ressortir sèche).",
+   "duree": 60,
+   "portions": 8,
+   "notes": "Se mange froid : quelques tranches dans une boîte avec des crudités. Se garde 3 jours au frais et se congèle en tranches. On peut ajouter des olives dénoyautées. Sans fruits à coque.",
+   "source": "idee",
+   "favori": false,
+   "photo": "2a70d80c3dbecf36fb1e6169154c378f",
+   "photoCredit": "Sylvie Bidaux, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  "idee-gt-bugnes": {
+   "titre": "Bugnes (beignets lyonnais)",
+   "repas": [
+    "gouter"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "250 g de farine",
+    "2 œufs",
+    "40 g de beurre mou",
+    "30 g de sucre",
+    "1/2 sachet de levure chimique",
+    "1 pincée de sel",
+    "Zeste d'un citron (ou 1 c. à soupe d'eau de fleur d'oranger)",
+    "Huile de friture",
+    "Sucre glace"
+   ],
+   "etapes": "1. Mélanger la farine, le sucre, la levure et le sel. Ajouter les œufs, le beurre mou et le zeste, pétrir pour obtenir une pâte souple.\n2. Filmer et laisser reposer 2 h au frais.\n3. Étaler finement (2 à 3 mm), découper des losanges et faire une fente au milieu ; passer un coin dans la fente.\n4. Faire frire quelques secondes de chaque côté dans l'huile chaude, jusqu'à ce qu'elles soient dorées.\n5. Égoutter sur du papier absorbant et saupoudrer de sucre glace.",
+   "duree": 150,
+   "portions": 30,
+   "notes": "Version maison sûre : les bugnes de boulangerie sont parfois frites dans une huile ou un atelier où il y a des fruits à coque. Se gardent 2 jours dans une boîte en fer. Frire avec une huile sans fruits à coque (tournesol).",
+   "source": "idee",
+   "favori": false,
+   "photo": "52914167b8c5eade46a635f4c9d10410",
+   "photoCredit": "Marie-Lan Nguyen, CC BY 2.5, Wikimedia Commons"
+  },
+  "idee-gt-muffins-chocolat": {
+   "titre": "Muffins au chocolat",
+   "repas": [
+    "gouter"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "200 g de farine",
+    "30 g de cacao non sucré",
+    "1 sachet de levure chimique",
+    "120 g de sucre",
+    "2 œufs",
+    "20 cl de lait",
+    "80 g de beurre fondu",
+    "100 g de pépites de chocolat",
+    "1 pincée de sel"
+   ],
+   "etapes": "1. Préchauffer le four à 180 °C et garnir un moule à muffins de caissettes.\n2. Mélanger la farine, le cacao, la levure, le sucre et le sel.\n3. Dans un autre bol, fouetter les œufs, le lait et le beurre fondu.\n4. Verser le liquide sur la farine et mélanger juste assez, sans trop travailler. Ajouter les pépites.\n5. Remplir les caissettes aux 2/3 et cuire 20 min.",
+   "duree": 35,
+   "portions": 12,
+   "notes": "Choisir un cacao et des pépites sans mention « traces de fruits à coque ». Se congèlent bien : en sortir un le soir pour le goûter du lendemain.",
+   "source": "idee",
+   "favori": false,
+   "photo": "3e8131bb0c30bd8fdca2a851917a6bed",
+   "photoCredit": "Andy Li, CC0, Wikimedia Commons"
+  },
+  "idee-pl-pain-de-viande": {
+   "titre": "Pain de viande sauce tomate",
+   "repas": [
+    "plat"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "600 g de bœuf haché (ou moitié bœuf, moitié veau)",
+    "1 oignon",
+    "1 gousse d'ail",
+    "2 œufs",
+    "50 g de chapelure",
+    "5 cl de lait",
+    "Persil",
+    "400 g de coulis de tomate",
+    "1 c. à café de sucre",
+    "Sel, poivre",
+    "Purée ou pâtes pour servir"
+   ],
+   "etapes": "1. Préchauffer le four à 180 °C.\n2. Hacher l'oignon, l'ail et le persil. Mélanger avec la viande, les œufs, la chapelure trempée dans le lait, du sel et du poivre.\n3. Tasser dans un moule à cake huilé.\n4. Mélanger le coulis avec le sucre, en verser la moitié sur le pain de viande.\n5. Cuire 50 min, puis laisser reposer 10 min avant de couper en tranches. Chauffer le reste de coulis pour servir.",
+   "duree": 70,
+   "portions": 6,
+   "notes": "Se réchauffe bien en tranches avec la sauce, dans une boîte isotherme ; se mange aussi froid en sandwich. Vérifier que la chapelure ne contient pas de traces de pistache ou de cajou.",
+   "source": "idee",
+   "favori": false,
+   "photo": "80e4e0982979825f57a6e80e80e75191",
+   "photoCredit": "Roundhere44, CC0, Wikimedia Commons"
+  },
+  "idee-ent-soupe-pois-casses": {
+   "titre": "Soupe de pois cassés",
+   "repas": [
+    "entree",
+    "plat"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "300 g de pois cassés",
+    "1 carotte",
+    "1 oignon",
+    "1 pomme de terre",
+    "1,2 l d'eau",
+    "1 feuille de laurier",
+    "100 g de dés de jambon ou de lardons (facultatif)",
+    "1 noix de beurre",
+    "Sel"
+   ],
+   "etapes": "1. Rincer les pois cassés.\n2. Faire revenir l'oignon émincé dans le beurre, ajouter la carotte et la pomme de terre en morceaux.\n3. Ajouter les pois cassés, l'eau et le laurier. Cuire 45 min à petit feu en remuant de temps en temps.\n4. Retirer le laurier, mixer et saler. Ajouter les dés de jambon poêlés si on veut.",
+   "duree": 60,
+   "portions": 4,
+   "notes": "Soupe nourrissante d'hiver, à mettre bien chaude dans un thermos. Épaissit en refroidissant : ajouter un peu d'eau en réchauffant. Sans fruits à coque.",
+   "source": "idee",
+   "favori": false,
+   "photo": "88c2ea5e5dff0a40dfbe45f2b2847bbd",
+   "photoCredit": "Mx. Granger, CC0, Wikimedia Commons"
   }
  },
  "menus": {
