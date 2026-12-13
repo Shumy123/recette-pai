@@ -1046,6 +1046,157 @@
    "favori": false,
    "photo": "88c2ea5e5dff0a40dfbe45f2b2847bbd",
    "photoCredit": "Mx. Granger, CC0, Wikimedia Commons"
+  },
+  "idee-pl-poulet-basquaise": {
+   "titre": "Poulet basquaise doux",
+   "repas": [
+    "plat"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "4 hauts de cuisse de poulet sans peau",
+    "1 poivron rouge",
+    "1 poivron vert",
+    "1 oignon",
+    "2 gousses d'ail",
+    "400 g de tomates concassées",
+    "1 pincée de paprika doux",
+    "2 c. à soupe d'huile d'olive",
+    "Sel",
+    "200 g de riz pour servir"
+   ],
+   "etapes": "1. Émincer l'oignon et les poivrons en lanières, hacher l'ail.\n2. Dorer le poulet 5 min dans l'huile d'olive, le réserver.\n3. Faire fondre l'oignon et les poivrons 10 min dans la même cocotte, ajouter l'ail.\n4. Ajouter les tomates, le paprika et le sel, remettre le poulet. Couvrir et mijoter 35 min à feu doux.\n5. Servir avec du riz.",
+   "duree": 55,
+   "portions": 4,
+   "notes": "Version douce sans piment d'Espelette pour l'enfant. Se réchauffe très bien : à mettre en boîte isotherme avec le riz. Se garde 2 jours au frais.",
+   "source": "idee",
+   "favori": false,
+   "photo": "ce55004cf7bc7a040e82450ef67374be",
+   "photoCredit": "Arnaud 25, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  "idee-pl-brandade": {
+   "titre": "Brandade de morue parmentière",
+   "repas": [
+    "plat"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "400 g de morue dessalée (ou de cabillaud frais)",
+    "800 g de pommes de terre",
+    "25 cl de lait",
+    "2 gousses d'ail",
+    "4 c. à soupe d'huile d'olive",
+    "1 feuille de laurier",
+    "Un peu de chapelure ou de fromage râpé",
+    "Poivre"
+   ],
+   "etapes": "1. Si la morue est salée, la dessaler 24 h dans l'eau froide en changeant l'eau 3 ou 4 fois.\n2. Cuire les pommes de terre épluchées 20 min à l'eau.\n3. Pocher le poisson 10 min dans le lait frémissant avec l'ail et le laurier, puis l'émietter en retirant les arêtes.\n4. Écraser les pommes de terre avec le poisson, l'ail, l'huile d'olive et un peu du lait de cuisson.\n5. Verser dans un plat, parsemer de chapelure ou de fromage et gratiner 15 min à 200 °C.",
+   "duree": 50,
+   "portions": 4,
+   "notes": "Avec du cabillaud frais, pas besoin de dessaler. Se réchauffe bien en boîte isotherme ; servir avec une salade verte.",
+   "source": "idee",
+   "favori": false,
+   "photo": "7bb9d8d389a1e8819be4b3953a39540f",
+   "photoCredit": "Véronique Pagnier, CC BY-SA 3.0, Wikimedia Commons"
+  },
+  "idee-ds-buche-noel": {
+   "titre": "Bûche de Noël roulée au chocolat",
+   "repas": [
+    "dessert",
+    "gouter"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "4 œufs",
+    "100 g de sucre",
+    "80 g de farine",
+    "20 g de cacao en poudre non sucré",
+    "200 g de chocolat noir pâtissier",
+    "20 cl de crème liquide entière",
+    "Sucre glace et framboises pour décorer"
+   ],
+   "etapes": "1. Préchauffer le four à 200 °C et couvrir une plaque de papier cuisson.\n2. Fouetter les œufs et le sucre 5 min jusqu'à ce que le mélange blanchisse, puis incorporer délicatement la farine et le cacao tamisés.\n3. Étaler la pâte sur la plaque et cuire 8 à 10 min. Retourner sur un torchon humide, retirer le papier et rouler le biscuit dans le torchon pour le laisser tiédir.\n4. Chauffer la crème, la verser sur le chocolat cassé, mélanger et laisser refroidir pour que la ganache épaississe.\n5. Dérouler le biscuit, étaler la moitié de la ganache, rouler à nouveau puis couvrir avec le reste. Strier à la fourchette, réserver 2 h au frais et décorer.",
+   "duree": 45,
+   "portions": 8,
+   "notes": "Pour les fêtes de fin d'année. Vérifier sur le chocolat et le cacao l'absence de la mention traces de fruits à coque. Ne pas utiliser de décorations en pâte d'amande ni de pralin. Une tranche se glisse dans une petite boîte pour le goûter.",
+   "source": "idee",
+   "favori": false,
+   "photo": "2f6f6a3d8244048f1a56032d2125fd14",
+   "photoCredit": "Mathieu MD, CC BY-SA 3.0, Wikimedia Commons"
+  },
+  "idee-gt-kouign-amann": {
+   "titre": "Kouign-amann maison",
+   "repas": [
+    "gouter"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "250 g de farine",
+    "5 g de levure de boulanger sèche",
+    "15 cl d'eau tiède",
+    "1 pincée de sel",
+    "150 g de beurre demi-sel bien froid",
+    "150 g de sucre"
+   ],
+   "etapes": "1. Mélanger farine, levure, sel et eau, pétrir 5 min. Laisser lever 1 h.\n2. Étaler la pâte en rectangle, poser le beurre aplati au centre et refermer la pâte dessus.\n3. Étaler en long rectangle, parsemer d'un tiers du sucre et plier en trois. Tourner d'un quart de tour et recommencer 2 fois, avec 15 min au frais entre chaque tour.\n4. Étaler la pâte, la rouler et couper 8 tranches. Les poser dans des moules à muffins beurrés et laisser gonfler 30 min.\n5. Cuire 25 min à 200 °C. Démouler aussitôt pour que le caramel ne colle pas.",
+   "duree": 150,
+   "portions": 8,
+   "notes": "Spécialité bretonne au beurre et au sucre, sans fruits à coque. À réserver aux goûters de fête (très sucré). Se garde 1 jour dans une boîte.",
+   "source": "idee",
+   "favori": false,
+   "photo": "2ebe01a95e4c1571e118d134ed668cc1",
+   "photoCredit": "Syced, CC0, Wikimedia Commons"
+  },
+  "idee-gt-muffins-myrtilles": {
+   "titre": "Muffins aux myrtilles",
+   "repas": [
+    "gouter"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "250 g de farine",
+    "100 g de sucre",
+    "1 sachet de levure chimique",
+    "1 pincée de sel",
+    "2 œufs",
+    "15 cl de lait",
+    "80 g de beurre fondu",
+    "150 g de myrtilles (fraîches ou surgelées)"
+   ],
+   "etapes": "1. Préchauffer le four à 180 °C et garnir un moule à muffins de caissettes.\n2. Mélanger farine, sucre, levure et sel dans un saladier.\n3. Dans un autre bol, battre les œufs avec le lait et le beurre fondu.\n4. Verser le liquide sur les poudres et mélanger rapidement sans trop travailler la pâte. Ajouter les myrtilles (surgelées : sans les décongeler).\n5. Remplir les caissettes aux 3/4 et cuire 20 à 22 min.",
+   "duree": 35,
+   "portions": 12,
+   "notes": "Sans fruits à coque. Se congèlent très bien : en sortir un le soir pour le goûter du lendemain.",
+   "source": "idee",
+   "favori": false,
+   "photo": "9337598fb7530625f38cca5574a3fa6f",
+   "photoCredit": "N i c o l a, CC BY 2.0, Wikimedia Commons"
+  },
+  "idee-ent-salade-pommes-de-terre": {
+   "titre": "Salade de pommes de terre au thon",
+   "repas": [
+    "entree",
+    "plat"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "600 g de pommes de terre à chair ferme",
+    "1 boîte de thon au naturel (140 g)",
+    "1 échalote",
+    "Ciboulette",
+    "3 c. à soupe d'huile de colza ou d'olive",
+    "1 c. à soupe de vinaigre",
+    "1 c. à café de moutarde",
+    "Sel, poivre"
+   ],
+   "etapes": "1. Cuire les pommes de terre avec la peau 20 à 25 min dans l'eau salée. Les peler tièdes et les couper en rondelles.\n2. Préparer la vinaigrette avec la moutarde, le vinaigre, l'huile, le sel et le poivre.\n3. Ajouter l'échalote hachée finement, le thon émietté et la ciboulette ciselée.\n4. Mélanger délicatement avec les pommes de terre encore tièdes pour qu'elles absorbent la sauce.",
+   "duree": 35,
+   "portions": 4,
+   "notes": "Se mange froide : idéale dans une boîte avec un pain de glace. Se garde 2 jours au frais.",
+   "source": "idee",
+   "favori": false,
+   "photo": "5b890beaa430f21183c2592f7c450bba",
+   "photoCredit": "DocteurCosmos, CC BY-SA 3.0, Wikimedia Commons"
   }
  },
  "menus": {
