@@ -1197,6 +1197,100 @@
    "favori": false,
    "photo": "5b890beaa430f21183c2592f7c450bba",
    "photoCredit": "DocteurCosmos, CC BY-SA 3.0, Wikimedia Commons"
+  },
+  "idee-pl-carbonara": {
+   "titre": "Spaghetti à la carbonara",
+   "repas": [
+    "plat"
+   ],
+   "cuisine": "italienne",
+   "ingredients": [
+    "300 g de spaghetti",
+    "150 g de lardons (ou dés de jambon)",
+    "3 jaunes d'œufs + 1 œuf entier",
+    "50 g de parmesan râpé",
+    "Poivre"
+   ],
+   "etapes": "1. Cuire les spaghetti dans une grande casserole d'eau salée. Garder un petit verre d'eau de cuisson.\n2. Faire dorer les lardons à la poêle, sans matière grasse.\n3. Battre les jaunes, l'œuf entier et le parmesan avec un peu de poivre.\n4. Hors du feu, mélanger les pâtes égouttées avec les lardons, puis verser les œufs en remuant vite, avec 2 à 3 c. à soupe d'eau de cuisson pour une sauce crémeuse.",
+   "duree": 20,
+   "portions": 4,
+   "notes": "Pour le panier repas : bien chaude dans une boîte isotherme (thermos alimentaire). Vérifier l'étiquette du parmesan râpé et des lardons.",
+   "source": "idee",
+   "favori": false,
+   "photo": "d92db22c1c60f7503982336a64d492a8",
+   "photoCredit": "Mattes Boch, domaine public, Wikimedia Commons"
+  },
+  "idee-gt-croissants": {
+   "titre": "Croissants maison",
+   "repas": [
+    "gouter"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "500 g de farine",
+    "10 g de sel",
+    "60 g de sucre",
+    "20 g de levure fraîche de boulanger (ou 7 g de levure sèche)",
+    "25 cl de lait tiède",
+    "250 g de beurre froid (pour le tourage)",
+    "1 jaune d'œuf + 1 c. à soupe de lait pour dorer"
+   ],
+   "etapes": "1. Mélanger farine, sel, sucre, levure et lait jusqu'à obtenir une pâte lisse. Filmer et laisser 1 h au frais.\n2. Aplatir le beurre froid en carré entre deux feuilles de papier cuisson.\n3. Étaler la pâte en rectangle, poser le beurre au centre et refermer la pâte dessus.\n4. Étaler en long rectangle et plier en trois. Laisser 30 min au frais. Recommencer encore 2 fois.\n5. Étaler la pâte sur 4 mm, couper des triangles et les rouler de la base vers la pointe.\n6. Laisser pousser 1 h 30 à 2 h à température ambiante, jusqu'à ce qu'ils doublent.\n7. Dorer au jaune d'œuf et cuire 15 à 18 min à 190 °C.",
+   "duree": 240,
+   "portions": 12,
+   "notes": "Recette du week-end : se congèlent crus après façonnage, à cuire le matin. Les croissants de boulangerie sont souvent fabriqués à côté des croissants aux amandes ou à la pistache : la version maison évite les traces.",
+   "source": "idee",
+   "favori": false,
+   "photo": "de79e589503ec7a1e1ce9a64667a4a49",
+   "photoCredit": "Christophe Marcheux, domaine public, Wikimedia Commons"
+  },
+  "idee-gt-brownie": {
+   "titre": "Brownies au chocolat au lait (sans noix)",
+   "repas": [
+    "gouter",
+    "dessert"
+   ],
+   "cuisine": "américaine",
+   "ingredients": [
+    "200 g de chocolat au lait pâtissier",
+    "120 g de beurre",
+    "100 g de sucre",
+    "3 œufs",
+    "100 g de farine",
+    "1 pincée de sel",
+    "Pour la sauce (facultatif) : 50 g de chocolat au lait + 5 cl de crème"
+   ],
+   "etapes": "1. Préchauffer le four à 180 °C. Beurrer un moule carré.\n2. Faire fondre le chocolat avec le beurre au bain-marie ou au micro-ondes.\n3. Fouetter les œufs avec le sucre, ajouter le chocolat fondu, puis la farine et le sel.\n4. Verser dans le moule et cuire 20 à 25 min : le centre doit rester un peu fondant.\n5. Laisser refroidir avant de couper en carrés. Pour la sauce, faire fondre le chocolat dans la crème chaude et napper au moment de servir (à la maison).",
+   "duree": 40,
+   "portions": 8,
+   "notes": "Les brownies du commerce contiennent très souvent des noix ou des noix de cajou : version maison sans fruits à coque. Vérifier que le chocolat ne porte pas la mention « traces de fruits à coque ». Se garde 3 jours dans une boîte.",
+   "source": "idee",
+   "favori": false,
+   "photo": "5fad413e845509fba622bc748ed6ec42",
+   "photoCredit": "Evian Pepper, domaine public, Wikimedia Commons"
+  },
+  "idee-ds-tarte-chocolat-blanc-framboises": {
+   "titre": "Tarte au chocolat blanc et aux framboises",
+   "repas": [
+    "dessert",
+    "gouter"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "1 pâte sablée (maison ou du commerce, étiquette vérifiée)",
+    "150 g de chocolat blanc",
+    "20 cl de crème liquide entière",
+    "1 œuf",
+    "250 g de framboises (fraîches ou surgelées)"
+   ],
+   "etapes": "1. Préchauffer le four à 180 °C. Foncer un moule avec la pâte, piquer le fond et cuire à blanc 15 min.\n2. Faire chauffer la crème, la verser sur le chocolat blanc en morceaux et mélanger jusqu'à ce qu'il fonde.\n3. Ajouter l'œuf battu.\n4. Répartir la moitié des framboises sur le fond de tarte, verser la crème au chocolat blanc.\n5. Cuire 15 à 20 min à 160 °C : la crème doit être prise. Laisser refroidir puis décorer avec le reste des framboises.",
+   "duree": 60,
+   "portions": 8,
+   "notes": "Vérifier que le chocolat blanc et la pâte ne portent pas la mention « traces de fruits à coque » (souvent le cas sur les chocolats blancs). Se garde 2 jours au frais ; à emporter en part dans une boîte rigide.",
+   "source": "idee",
+   "favori": false,
+   "photo": "63e359dd65b1f329b758cf7a0dd3e0a9",
+   "photoCredit": "Katrin Gilger, CC BY-SA 2.0, Wikimedia Commons"
   }
  },
  "menus": {
