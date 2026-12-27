@@ -1197,6 +1197,247 @@
    "favori": false,
    "photo": "5b890beaa430f21183c2592f7c450bba",
    "photoCredit": "DocteurCosmos, CC BY-SA 3.0, Wikimedia Commons"
+  },
+  "idee-pl-carbonara": {
+   "titre": "Spaghetti à la carbonara",
+   "repas": [
+    "plat"
+   ],
+   "cuisine": "italienne",
+   "ingredients": [
+    "300 g de spaghetti",
+    "150 g de lardons (ou dés de jambon)",
+    "3 jaunes d'œufs + 1 œuf entier",
+    "50 g de parmesan râpé",
+    "Poivre"
+   ],
+   "etapes": "1. Cuire les spaghetti dans une grande casserole d'eau salée. Garder un petit verre d'eau de cuisson.\n2. Faire dorer les lardons à la poêle, sans matière grasse.\n3. Battre les jaunes, l'œuf entier et le parmesan avec un peu de poivre.\n4. Hors du feu, mélanger les pâtes égouttées avec les lardons, puis verser les œufs en remuant vite, avec 2 à 3 c. à soupe d'eau de cuisson pour une sauce crémeuse.",
+   "duree": 20,
+   "portions": 4,
+   "notes": "Pour le panier repas : bien chaude dans une boîte isotherme (thermos alimentaire). Vérifier l'étiquette du parmesan râpé et des lardons.",
+   "source": "idee",
+   "favori": false,
+   "photo": "d92db22c1c60f7503982336a64d492a8",
+   "photoCredit": "Mattes Boch, domaine public, Wikimedia Commons"
+  },
+  "idee-gt-croissants": {
+   "titre": "Croissants maison",
+   "repas": [
+    "gouter"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "500 g de farine",
+    "10 g de sel",
+    "60 g de sucre",
+    "20 g de levure fraîche de boulanger (ou 7 g de levure sèche)",
+    "25 cl de lait tiède",
+    "250 g de beurre froid (pour le tourage)",
+    "1 jaune d'œuf + 1 c. à soupe de lait pour dorer"
+   ],
+   "etapes": "1. Mélanger farine, sel, sucre, levure et lait jusqu'à obtenir une pâte lisse. Filmer et laisser 1 h au frais.\n2. Aplatir le beurre froid en carré entre deux feuilles de papier cuisson.\n3. Étaler la pâte en rectangle, poser le beurre au centre et refermer la pâte dessus.\n4. Étaler en long rectangle et plier en trois. Laisser 30 min au frais. Recommencer encore 2 fois.\n5. Étaler la pâte sur 4 mm, couper des triangles et les rouler de la base vers la pointe.\n6. Laisser pousser 1 h 30 à 2 h à température ambiante, jusqu'à ce qu'ils doublent.\n7. Dorer au jaune d'œuf et cuire 15 à 18 min à 190 °C.",
+   "duree": 240,
+   "portions": 12,
+   "notes": "Recette du week-end : se congèlent crus après façonnage, à cuire le matin. Les croissants de boulangerie sont souvent fabriqués à côté des croissants aux amandes ou à la pistache : la version maison évite les traces.",
+   "source": "idee",
+   "favori": false,
+   "photo": "de79e589503ec7a1e1ce9a64667a4a49",
+   "photoCredit": "Christophe Marcheux, domaine public, Wikimedia Commons"
+  },
+  "idee-gt-brownie": {
+   "titre": "Brownies au chocolat au lait (sans noix)",
+   "repas": [
+    "gouter",
+    "dessert"
+   ],
+   "cuisine": "américaine",
+   "ingredients": [
+    "200 g de chocolat au lait pâtissier",
+    "120 g de beurre",
+    "100 g de sucre",
+    "3 œufs",
+    "100 g de farine",
+    "1 pincée de sel",
+    "Pour la sauce (facultatif) : 50 g de chocolat au lait + 5 cl de crème"
+   ],
+   "etapes": "1. Préchauffer le four à 180 °C. Beurrer un moule carré.\n2. Faire fondre le chocolat avec le beurre au bain-marie ou au micro-ondes.\n3. Fouetter les œufs avec le sucre, ajouter le chocolat fondu, puis la farine et le sel.\n4. Verser dans le moule et cuire 20 à 25 min : le centre doit rester un peu fondant.\n5. Laisser refroidir avant de couper en carrés. Pour la sauce, faire fondre le chocolat dans la crème chaude et napper au moment de servir (à la maison).",
+   "duree": 40,
+   "portions": 8,
+   "notes": "Les brownies du commerce contiennent très souvent des noix ou des noix de cajou : version maison sans fruits à coque. Vérifier que le chocolat ne porte pas la mention « traces de fruits à coque ». Se garde 3 jours dans une boîte.",
+   "source": "idee",
+   "favori": false,
+   "photo": "5fad413e845509fba622bc748ed6ec42",
+   "photoCredit": "Evian Pepper, domaine public, Wikimedia Commons"
+  },
+  "idee-ds-tarte-chocolat-blanc-framboises": {
+   "titre": "Tarte au chocolat blanc et aux framboises",
+   "repas": [
+    "dessert",
+    "gouter"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "1 pâte sablée (maison ou du commerce, étiquette vérifiée)",
+    "150 g de chocolat blanc",
+    "20 cl de crème liquide entière",
+    "1 œuf",
+    "250 g de framboises (fraîches ou surgelées)"
+   ],
+   "etapes": "1. Préchauffer le four à 180 °C. Foncer un moule avec la pâte, piquer le fond et cuire à blanc 15 min.\n2. Faire chauffer la crème, la verser sur le chocolat blanc en morceaux et mélanger jusqu'à ce qu'il fonde.\n3. Ajouter l'œuf battu.\n4. Répartir la moitié des framboises sur le fond de tarte, verser la crème au chocolat blanc.\n5. Cuire 15 à 20 min à 160 °C : la crème doit être prise. Laisser refroidir puis décorer avec le reste des framboises.",
+   "duree": 60,
+   "portions": 8,
+   "notes": "Vérifier que le chocolat blanc et la pâte ne portent pas la mention « traces de fruits à coque » (souvent le cas sur les chocolats blancs). Se garde 2 jours au frais ; à emporter en part dans une boîte rigide.",
+   "source": "idee",
+   "favori": false,
+   "photo": "63e359dd65b1f329b758cf7a0dd3e0a9",
+   "photoCredit": "Katrin Gilger, CC BY-SA 2.0, Wikimedia Commons"
+  },
+  "idee-ds-tarte-citron-meringuee": {
+   "titre": "Tarte au citron meringuée",
+   "repas": [
+    "dessert",
+    "gouter"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "1 pâte sablée (maison ou du commerce, étiquette vérifiée)",
+    "3 citrons non traités",
+    "3 œufs + 2 jaunes (garder les 2 blancs pour la meringue)",
+    "120 g de sucre",
+    "80 g de beurre",
+    "1 cuillère à soupe de fécule de maïs",
+    "Meringue : 2 blancs d'œufs, 100 g de sucre"
+   ],
+   "etapes": "1. Préchauffer le four à 180 °C. Foncer un moule avec la pâte, piquer le fond et cuire à blanc 20 min.\n2. Râper le zeste d'un citron et presser les trois citrons.\n3. Dans une casserole, fouetter les 3 œufs, les 2 jaunes, le sucre et la fécule, ajouter le jus et le zeste.\n4. Cuire à feu doux sans cesser de fouetter jusqu'à ce que la crème épaississe, puis ajouter le beurre en morceaux hors du feu.\n5. Verser la crème sur le fond de tarte et laisser prendre au frais au moins 2 h.\n6. Monter les 2 blancs en neige ferme en ajoutant le sucre petit à petit, étaler sur la crème et dorer 5 à 8 min sous le gril du four, en surveillant.",
+   "duree": 75,
+   "portions": 8,
+   "notes": "Vérifier que la pâte sablée du commerce ne contient pas de poudre d'amande ni la mention « traces de fruits à coque ». La meringue s'écrase un peu dans le sac : emporter la part dans une boîte rigide haute, avec un pain de glace. Sans meringue, la tarte se transporte encore plus facilement.",
+   "source": "idee",
+   "favori": false,
+   "photo": "573588c349e74ebee80d0e8bb94fb6a9",
+   "photoCredit": "Jeangagnon, CC BY-SA 3.0, Wikimedia Commons"
+  },
+  "idee-ent-soupe-oignon": {
+   "titre": "Soupe à l'oignon gratinée",
+   "repas": [
+    "entree",
+    "plat"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "4 gros oignons",
+    "30 g de beurre",
+    "1 cuillère à soupe de farine",
+    "1 litre de bouillon de bœuf ou de légumes (étiquette vérifiée)",
+    "4 tranches de pain",
+    "80 g d'emmental râpé",
+    "Sel, poivre"
+   ],
+   "etapes": "1. Émincer finement les oignons.\n2. Les faire fondre dans le beurre à feu doux 20 à 25 min, en remuant, jusqu'à ce qu'ils soient bien dorés.\n3. Saupoudrer de farine, mélanger 1 min puis verser le bouillon chaud.\n4. Laisser mijoter 20 min, saler et poivrer.\n5. Verser dans des bols, poser une tranche de pain grillé, couvrir d'emmental et passer 5 min sous le gril du four.",
+   "duree": 55,
+   "portions": 4,
+   "notes": "Pour le panier repas : verser la soupe bien chaude dans un thermos et mettre à part, dans une petite boîte, des croûtons de pain grillé au fromage à tremper au moment du repas.",
+   "source": "idee",
+   "favori": false,
+   "photo": "ee22834bfec2422cd5ed58d95ae72c0c",
+   "photoCredit": "Arnaud 25, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  "idee-ds-creme-brulee": {
+   "titre": "Crème brûlée à la vanille",
+   "repas": [
+    "dessert"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "50 cl de crème liquide entière",
+    "5 jaunes d'œufs",
+    "80 g de sucre",
+    "1 gousse de vanille (ou 1 cuillère à café d'extrait)",
+    "4 cuillères à soupe de cassonade"
+   ],
+   "etapes": "1. Préchauffer le four à 100 °C.\n2. Faire chauffer la crème avec la gousse de vanille fendue, sans bouillir, puis laisser infuser 10 min.\n3. Fouetter les jaunes avec le sucre sans les faire mousser, puis verser la crème tiède en mélangeant.\n4. Répartir dans des ramequins et cuire 1 h à 100 °C : la crème doit trembler légèrement au centre.\n5. Laisser refroidir puis 3 h au frais. Juste avant de servir, saupoudrer de cassonade et caraméliser au chalumeau ou sous le gril.",
+   "duree": 90,
+   "portions": 6,
+   "notes": "Pour l'école : mettre la crème en petit pot avec couvercle et caraméliser le matin même, ou emporter la cassonade à part. Garder au frais avec un pain de glace.",
+   "source": "idee",
+   "favori": false,
+   "photo": "432a183914f8ec5468165ac898b866a0",
+   "photoCredit": "Arnaud 25, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  "idee-pl-flamiche-poireaux": {
+   "titre": "Flamiche aux poireaux",
+   "repas": [
+    "plat",
+    "entree"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "2 pâtes feuilletées ou brisées (étiquette vérifiée)",
+    "4 poireaux",
+    "30 g de beurre",
+    "2 œufs",
+    "20 cl de crème fraîche",
+    "50 g d'emmental ou de maroilles doux",
+    "Sel, poivre, muscade"
+   ],
+   "etapes": "1. Laver et émincer les poireaux, les faire fondre 15 min dans le beurre à feu doux.\n2. Préchauffer le four à 200 °C. Foncer un moule avec une pâte.\n3. Mélanger les œufs, la crème, le fromage, sel, poivre et une pincée de muscade, puis ajouter les poireaux.\n4. Verser sur la pâte, couvrir avec la seconde pâte, souder les bords et faire un petit trou au centre.\n5. Dorer au jaune d'œuf et cuire 35 min.",
+   "duree": 60,
+   "portions": 6,
+   "notes": "Spécialité du Nord. Se mange tiède ou froide : une part dans une boîte avec une salade verte, idéal pour le panier repas.",
+   "source": "idee",
+   "favori": false,
+   "photo": "d8c8dabb14421d39935383c688f8ce52",
+   "photoCredit": "Bycro, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  "idee-pl-galette-complete": {
+   "titre": "Galette complète (jambon, œuf, fromage)",
+   "repas": [
+    "plat"
+   ],
+   "cuisine": "française",
+   "ingredients": [
+    "250 g de farine de sarrasin",
+    "1 œuf (pour la pâte)",
+    "60 cl d'eau froide",
+    "1 pincée de sel",
+    "Beurre pour la cuisson",
+    "Par galette : 1 tranche de jambon, 1 œuf, 1 poignée d'emmental râpé"
+   ],
+   "etapes": "1. Mélanger la farine de sarrasin, le sel et l'œuf, puis ajouter l'eau petit à petit en fouettant. Laisser reposer 1 h (ou la veille au frais).\n2. Faire chauffer une grande poêle beurrée et y étaler une louche de pâte.\n3. Quand la galette se décolle, la retourner, poser le fromage, le jambon puis casser l'œuf au centre.\n4. Replier les bords en carré et laisser cuire jusqu'à ce que le blanc soit pris.",
+   "duree": 30,
+   "portions": 6,
+   "notes": "Pour le panier repas, faire cuire l'œuf bien pris (ou le remplacer par du fromage en plus), puis rouler la galette et la couper en deux : elle se mange froide ou réchauffée.",
+   "source": "idee",
+   "favori": false,
+   "photo": "d676a6fb4bb791795c833d975dff3796",
+   "photoCredit": "Jacklee, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  "idee-pl-moussaka": {
+   "titre": "Moussaka (aubergines, bœuf et béchamel)",
+   "repas": [
+    "plat"
+   ],
+   "cuisine": "grecque",
+   "ingredients": [
+    "3 aubergines",
+    "500 g de bœuf haché",
+    "1 oignon",
+    "1 gousse d'ail",
+    "400 g de tomates concassées",
+    "1 pincée de cannelle",
+    "Huile d'olive",
+    "Béchamel : 40 g de beurre, 40 g de farine, 50 cl de lait, muscade",
+    "50 g d'emmental ou de parmesan râpé",
+    "Sel, poivre"
+   ],
+   "etapes": "1. Couper les aubergines en tranches, les badigeonner d'huile et les faire dorer 20 min au four à 200 °C.\n2. Faire revenir l'oignon et l'ail, ajouter la viande, puis les tomates, la cannelle, sel et poivre. Laisser mijoter 15 min.\n3. Préparer la béchamel : faire fondre le beurre, ajouter la farine, puis le lait en fouettant jusqu'à épaississement ; ajouter la muscade.\n4. Dans un plat, alterner aubergines et viande, finir par la béchamel et le fromage.\n5. Cuire 35 min à 180 °C et laisser reposer 10 min avant de couper.",
+   "duree": 90,
+   "portions": 6,
+   "notes": "Grand classique grec. Se réchauffe très bien : à emporter dans un thermos alimentaire. Certaines recettes ajoutent des pignons : ne pas en mettre.",
+   "source": "idee",
+   "favori": false,
+   "photo": "00ccd880d346f57f43521a1c5487fe36",
+   "photoCredit": "Michael Wittwer, CC BY-SA 4.0, Wikimedia Commons"
   }
  },
  "menus": {
